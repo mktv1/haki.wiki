@@ -1,4 +1,4 @@
-Welcome to the haki wiki!
+
 
 ## LIÇÃO 1: ALFABETO E PRONÚNCIA  
 No alfabeto basico do **HAKI**  há 20 letras, sendo  
