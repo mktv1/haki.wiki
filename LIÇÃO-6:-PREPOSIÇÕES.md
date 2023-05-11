@@ -1,7 +1,7 @@
 Preposição é uma classe de palavras  que liga dois elementos 
 da oração, subordinando o segundo ao primeiro .
 
-* VAH – a, na direção de
+* VAH – a ,na direção de
 * FEHNI – antes, na frente de
 * LI – de (quantidade ,propriedade,propriedade)
 * VIGE – durante
@@ -16,4 +16,4 @@ da oração, subordinando o segundo ao primeiro .
 * FAH – acima de ,super ,superior
 * JUFE – através de, por entre
 * TAI'FEH – ao redor, cerca de
-* VES -   que  
+* VES - que  
