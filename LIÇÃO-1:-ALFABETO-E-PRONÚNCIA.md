@@ -19,7 +19,7 @@ E mais 15 consoantes :
 Portugues  mas é necessário tomar cuidado com alguns 
 detalhes como nos exemplos abaixo:
 *  D    como em  **DADO**  nunca como em **DIA**   
-*  X   como em  **CAIXA** ou **XADREZ** nunca como em **EXA** 
+*  X   como em  **CAIXA** ou **XADREZ** nunca como em **HEXA** 
 ou **FLEXÃO**   
 * H  é sempre aspirado como na  palavra  **RATO** ou como
 na palavra de lingua inglesa **HOUSE**  
