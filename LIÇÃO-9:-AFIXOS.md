@@ -1,4 +1,4 @@
- Os **Afixos,** são **acréscimos** aplicados **radical** 
+ Os **Afixos,** são **acréscimos** aplicados ao **radical** 
 de certas palavras para alterar o sentido dela 
 ou sua classe gramatical.
  Os **Afixos** subdividem-se em **dois tipos** :
