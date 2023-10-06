@@ -23,7 +23,7 @@ detalhes como nos exemplos abaixo:
 ou **FLEXÃO**   
 * H  é sempre aspirado como na  palavra  **RATO** ou como
 na palavra de lingua inglesa **HOUSE**  
-nunca como em  **CARETA** ou **CARA** 
+nunca como em  **CARETA** ou **CORUJA** 
 * S    é sempre forte e sibilante como  em **SAPO** ou **ASSIM** 
 nunca como em **CASA**  
 * G  é sempre gutural como em  **GATO** , nunca é pronunciado 
