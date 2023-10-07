@@ -1,8 +1,7 @@
 Preposição é uma classe de palavras  que liga dois elementos 
 da oração, subordinando o segundo ao primeiro .
 
-Preposição é uma classe de palavras  que liga dois elementos 
-da oração, subordinando o segundo ao primeiro .
+
 
 * VAH –  *a, na direção de* 
 * FEHNI – *antes, na frente de* 
