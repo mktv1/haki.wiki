@@ -2,7 +2,9 @@
 * Na lingua **HAKI**  existe um único artigo o  **JI**   
 que corresponde a todos os artigos do português 
 sejam eles artigos definidos ou indefinidos.
-* **JI**  = *O, A, OS, AS, UM, UMA, UNS, UMAS* 
+* **JI**  = *O, A, OS, AS, UM, UMA, UNS, UMAS*  
+
+
 EXEMPLOS;
 * JI  NATA  (O  homen ) 
 * ji NATAX  (Os  homens )
