@@ -8,7 +8,6 @@ da oração, subordinando o segundo ao primeiro .
 * LI – de ( *quantidade ,propriedade* )  
 * VIGE – *durante* 
 * OENI – *contra* 
-* FEHNI– *além de* 
 * TE – *com* 
 * VAH – *para* 
 * FEH – *depois* 
