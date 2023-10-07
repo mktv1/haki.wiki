@@ -14,7 +14,9 @@ EXEMPLOS;
 ###### TONICIDADE  
 Todas as palavras em **HAKI**  são  
 oxítonas. Isto é, todas as palavras tem sílaba  
-tonica  na última sílaba :
+tonica  na última sílaba  
+
+
 EXEMPLOS:  
 * ue**KI**-*falar* 
 * es**KI**-*trabalhar*  
