@@ -5,7 +5,7 @@ Tanto na fala quanto na escrita estão envolvidas três pessoas do discurso:
 **PRONOMES PESSOAIS**  São denominados desta forma por terem a característica de substituírem os nomes, ou seja, os **SUBSTANTIVOS** .
 
 
-PORTUGUES | HAKI
+ PORTUGUES | HAKI
 ----------------- | ------
  OK | **EU**  
  SEK | **VOCÊ , VOCÊS**  
