@@ -11,6 +11,6 @@ Tanto na fala quanto na escrita estão envolvidas três pessoas do discurso:
  SEK | **VOCÊ , VOCÊS**  
  SAK | **ELE**  
  ISAK | **ELA**  
- GAK | **ELE,ELA**  para objetos e animais
+ GAK | **3º pessoa para objetos e animais**
  SIK | **NOS**  
  GELI | **ELES**  
