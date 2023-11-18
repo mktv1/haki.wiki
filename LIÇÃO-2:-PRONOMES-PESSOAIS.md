@@ -7,10 +7,10 @@ Tanto na fala quanto na escrita estão envolvidas três pessoas do discurso:
 
 PRONOMES PESSOAIS | HAKI 
 ----------------- | ------
-* OK          **EU**  
-* SEK      **VOCÊ , VOCÊS**  
-* SAK      **ELE**  
-* ISAK     **ELA**  
-* GAK      **ELE,ELA**  para objetos e animais
-* SIK        **NOS**  
-* GELI      **ELES**  
+ OK | **EU**  
+ SEK | **VOCÊ , VOCÊS**  
+ SAK | **ELE**  
+ ISAK     **ELA**  
+ GAK      **ELE,ELA**  para objetos e animais
+ SIK        **NOS**  
+ GELI      **ELES**  
