@@ -4,6 +4,9 @@ Tanto na fala quanto na escrita estão envolvidas três pessoas do discurso:
 -   a **3ª pessoa**: aquele de quem se fala (ele, ela, eles, elas), o assunto ou referente.
 **PRONOMES PESSOAIS**  São denominados desta forma por terem a característica de substituírem os nomes, ou seja, os **SUBSTANTIVOS** .
 
+
+PRONOMES PESSOAIS | HAKI 
+----------------- | ------
 * OK          **EU**  
 * SEK      **VOCÊ , VOCÊS**  
 * SAK      **ELE**  
